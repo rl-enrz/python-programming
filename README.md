@@ -1,2 +1,2 @@
-# python-programming
+# Python Programming
 Python programming repository
